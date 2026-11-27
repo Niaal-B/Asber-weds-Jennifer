@@ -1,13 +1,5 @@
 // All invitation content lives here. Edit this file to reuse the design.
 
-export type TimelineEvent = {
-  title: string;
-  icon: { src: string; alt: string; width: number; height: number };
-  time?: string;
-  date?: string;
-  place?: string;
-};
-
 export type Contact = { display: string; tel: string; whatsapp: string };
 
 const venueName = 'Parappan Square International Convention Centre';
@@ -52,36 +44,6 @@ export const wedding = {
     mapsUrl: '',
     mapsQuery: `${venueName}, ${venueAddress}`,
   },
-
-  events: [
-    {
-      title: 'Guests Arrival',
-      icon: { src: '/assets/ev-dining.png', alt: 'Illustration of a dining place setting', width: 640, height: 640 },
-    },
-    {
-      title: 'Nikah Ceremony',
-      time: '11:30 AM',
-      date: 'Saturday, 2 January 2027',
-      place: venueName,
-      icon: { src: '/assets/ev-mosque.png', alt: 'Illustration of a mosque with flowers', width: 476, height: 477 },
-    },
-    {
-      title: 'Arrival of Bride and Groom',
-      icon: { src: '/assets/ev-rings.png', alt: 'Illustration of wedding rings tied with a ribbon', width: 640, height: 640 },
-    },
-    {
-      title: 'Cake Cutting Ceremony',
-      icon: { src: '/assets/ev-cake.png', alt: 'Illustration of a floral wedding cake', width: 363, height: 446 },
-    },
-    {
-      title: 'Photography Session',
-      icon: { src: '/assets/ev-camera.png', alt: 'Illustration of a vintage camera with flowers', width: 442, height: 283 },
-    },
-    {
-      title: 'Departure',
-      icon: { src: '/assets/ev-car.png', alt: 'Illustration of a vintage wedding car with a veil', width: 474, height: 262 },
-    },
-  ] satisfies TimelineEvent[],
 
   blessing: {
     quote: 'May Allah bless you, and bless your union, and bring you together in goodness.',

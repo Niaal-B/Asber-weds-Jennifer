@@ -124,14 +124,6 @@ export function useInvitationMotion(playMusic: () => void) {
           opacity: 0, y: 34, scale: 0.96, duration: 1.5, ease: 'power2.out',
           scrollTrigger: { trigger: '[data-venue-art]', start: 'top 88%', once: true },
         });
-
-        /* --- Timeline items stagger in --- */
-        $$('.tl-item').forEach((item) => {
-          gsap.from($$('.tl-art, .tl-heart, .tl-text', item), {
-            opacity: 0, y: 22, duration: 0.9, ease: 'power2.out', stagger: 0.12,
-            scrollTrigger: { trigger: item, start: 'top 88%', once: true },
-          });
-        });
       });
     }
 

@@ -23,7 +23,6 @@ const PROBES = [
   '.count__divider', '#countTitle', '.count__grid', '#cdDays', '.cap',
   '.invite__card', '.il-bismillah', '.il-parents', '.il-wording', '.il-names', '.il-parentsbride', '.il-date', '.il-time', '.il-venue',
   '.venue__art', '#venueTitle', '.venue__name', '.venue__addr', '#mapBtn',
-  '.flow__stage', '#flowTitle', '.tl-item:nth-child(1)', '.tl-item:nth-child(2) .tl-text', '.tl-item:nth-child(6)',
   '.blessing__orn', '.blessing__quote', '.blessing__lead', '.blessing__names',
   '.closing', '#stdTitle', '.closing__names', '.closing__date', '.closing__rule', '.contact__title', '.contact__item', '#toTop',
   '.footer', '.footer__credit',
