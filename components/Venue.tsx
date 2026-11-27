@@ -9,8 +9,8 @@ export function Venue() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         className="venue__art"
-        src="/assets/mansion.png"
-        alt="Decorative illustration of an ornate Baroque building (artwork, not a photograph of the venue)"
+        src="/assets/mansion-sketch.png"
+        alt="Pencil sketch of an ornate Baroque building (artwork, not a photograph of the venue)"
         width={1000}
         height={808}
         loading="lazy"
