@@ -4,8 +4,6 @@ import { useCallback, useLayoutEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
-gsap.registerPlugin(ScrollTrigger);
-
 const $$ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => Array.from(r.querySelectorAll<T>(s));
 
 /**
@@ -19,6 +17,9 @@ export function useInvitationMotion(playMusic: () => void) {
   const enterRef = useRef<() => void>(() => {});
 
   useLayoutEffect(() => {
+    // Registered here, not at module load: ScrollTrigger touches <body> styles,
+    // which would make the server HTML differ from the client before hydration.
+    gsap.registerPlugin(ScrollTrigger);
     const root = document.documentElement;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const intro = document.getElementById('intro')!;
